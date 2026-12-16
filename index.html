@@ -4,9 +4,15 @@
 <meta charset="utf-8">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; font-src 'self'; img-src 'self' data:; media-src 'self'; form-action 'none'; base-uri 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2712%27 fill=%27%231C1F26%27/%3E%3Ctext x=%2732%27 y=%2744%27 font-family=%27Arial%27 font-size=%2740%27 font-weight=%27700%27 fill=%27%234B8EF0%27 text-anchor=%27middle%27%3EP%3C/text%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:title" content="PERFORM. – Athletiktraining für Fußballer">
+<meta property="og:description" content="Schneller werden. Auf dem Platz bleiben. Tests, Pläne und Online-Coaching für Fußballer:innen in Mittel- und Unterfranken.">
+<meta property="og:image" content="https://performbyjb.github.io/perform-website/img/portrait.jpg">
 <meta name="theme-color" content="#1C1F26">
 <title>PERFORM. – Athletiktraining für Fußballer</title>
-<meta name="description" content="Schneller werden. Auf dem Platz bleiben. Athletiktraining für Fußballer:innen in Mittel- und Unterfranken: Tests, Trainingspläne, Online-Coaching und Team-Checks, für fitte Spieler und in der Reha.">
+<meta name="description" content="Schneller werden. Auf dem Platz bleiben. Athletiktraining für Fußballer:innen in Mittel- und Unterfranken: Tests, Trainingspläne, Online-Coaching und Team-Checks, für fitte Spieler und ergänzend zur Behandlung nach Verletzung.">
 <style>
 @font-face{font-family:"Montserrat";font-weight:400;font-display:swap;src:url(fonts/m400.woff2) format("woff2")}
 @font-face{font-family:"Montserrat";font-weight:600;font-display:swap;src:url(fonts/m600.woff2) format("woff2")}
@@ -81,33 +87,6 @@ h3{font-size:19px;margin-bottom:6px}
 .os{background:rgba(255,255,255,.06);border:1px solid var(--line);border-radius:14px;padding:16px}
 .os b{color:var(--accl);display:block;margin-bottom:4px}
 .os span{color:var(--mut);font-size:14px}
-/* Beispiel */
-.case{background:#F3F6FB;color:var(--navy);border-radius:24px;padding:26px;border:3px dashed var(--acc)}
-.case .label{display:inline-block;background:var(--blue);color:#fff;font-weight:700;font-size:12px;letter-spacing:.06em;text-transform:uppercase;padding:5px 12px;border-radius:999px}
-.case h3{font-size:24px;margin:14px 0 4px}
-.case .pro{color:#4a566b;font-size:15px}
-.tl{display:grid;gap:14px;margin-top:22px}
-.tl>div{background:#fff;border:1px solid #DCE3EE;border-radius:14px;padding:16px}
-.tl b{display:block;color:var(--blue);font-size:13px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:4px}
-.tl span{color:#4a566b;font-size:15px}
-.rep{background:var(--navy);color:var(--txt);border-radius:16px;padding:20px;margin-top:16px}
-.rep h4{font-size:15px;margin-bottom:2px}
-.rep .sm{color:var(--mut);font-size:12px;margin-bottom:12px}
-.row{display:grid;grid-template-columns:110px 1fr;gap:10px;align-items:center;margin:11px 0;font-size:13px;color:var(--mut)}
-.row .bars i{display:block;height:11px;border-radius:6px;margin:3px 0}
-.row .bars .l{background:#7E93B8}
-.row .bars .r{background:var(--acc)}
-.legend{font-size:12px;color:var(--mut);margin-top:8px}
-.week{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin-top:10px;text-align:center}
-.week div{border-radius:10px;padding:8px 2px;background:#fff;border:1px solid #DCE3EE;font-size:11px;color:#4a566b;line-height:1.3}
-.week b{display:block;font-size:12px;color:var(--navy)}
-.week .k{background:var(--blue);border-color:var(--blue);color:#DCE8FA}.week .k b{color:#fff}
-.week .e{background:var(--acc);border-color:var(--acc);color:#0b1220}.week .e b{color:#0b1220}
-.week .t{background:#DCE8FA}
-.week .g{background:#1C1F26;border-color:#1C1F26;color:#DCE8FA}.week .g b{color:#fff}
-.case .out{background:var(--blue);color:#fff;border-radius:14px;padding:16px;margin-top:16px}
-.case .out span{color:#DCE8FA;font-size:15px}
-.case .fine{font-size:12px;color:#5a6577;margin-top:14px}
 .clips{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
 .clips figure{margin:0}
 .clips video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:16px;background:#161A21;box-shadow:0 14px 36px rgba(0,0,0,.4);display:block}
@@ -115,8 +94,6 @@ h3{font-size:19px;margin-bottom:6px}
 @media(max-width:600px){.clips{grid-template-columns:repeat(3,70%);overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}.clips figure{scroll-snap-align:start}}
 .pair{display:grid;gap:14px}
 .pair img{border-radius:18px;box-shadow:0 18px 44px rgba(0,0,0,.4)}
-/* Stimmen */
-.quote{border-left:4px solid var(--acc);padding:6px 0 6px 18px;color:var(--mut);font-style:italic}
 /* FAQ */
 details{background:var(--card);border-radius:12px;padding:16px 18px;margin-bottom:10px;border:1px solid var(--line)}
 summary{cursor:pointer;font-weight:600}
@@ -134,16 +111,17 @@ footer img{height:44px;width:auto;margin:0 auto 14px}
  .big{grid-template-columns:1fr 1fr}
  .big.rev>:first-child{order:2}
  .online-grid{grid-template-columns:repeat(4,1fr)}
- .tl{grid-template-columns:repeat(2,1fr)}
  section{padding:84px 0}
 }
+a:focus-visible,summary:focus-visible{outline:2px solid var(--accl);outline-offset:3px;border-radius:6px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 
 <nav class="nav"><div class="wrap">
 <div class="top">
-<a class="logo" href="#"><img src="img/logo.png" alt="PERFORM. by JB" width="778" height="219"></a>
+<a class="logo" href="#"><img src="img/logo.png" alt="PERFORM. – zur Startseite" width="778" height="219"></a>
 <a class="btn s" href="https://wa.me/491605951455">WhatsApp</a>
 </div>
 <div class="tabs">
@@ -163,7 +141,7 @@ footer img{height:44px;width:auto;margin:0 auto 14px}
 <div class="kicker">Athletiktraining für Fußballer ist nicht kompliziert.</div>
 <h1>Schneller werden.<span>Auf dem Platz bleiben.</span></h1>
 <p class="lead">Ich bin Justus, Sportwissenschaftler und selbst Fußballer. Ich zeige dir, wo du stehst, und gebe dir einen Plan, der in deine Woche passt.</p>
-<div class="chips"><span>Fit im Spielbetrieb</span><span>Zurück aus der Reha</span><span>Vor Ort oder online</span></div>
+<div class="chips"><span>Fit im Spielbetrieb</span><span>Aufbau nach Verletzung</span><span>Vor Ort oder online</span></div>
 <div class="btns">
 <a class="btn" href="https://wa.me/491605951455">Per WhatsApp schreiben</a>
 <a class="btn o" href="#angebote">Angebote ansehen</a>
@@ -171,15 +149,16 @@ footer img{height:44px;width:auto;margin:0 auto 14px}
 </div>
 <img src="img/portrait.jpg" alt="Justus Böhm auf dem Fußballplatz" width="1100" height="1467">
 </div></header>
+<main>
 
 <section class="mid" id="fuer-wen">
 <div class="wrap">
 <div class="eyebrow">Für wen</div>
 <h2>Für Fußballer:innen in Mittel- und Unterfranken</h2>
-<p class="lead" style="margin-bottom:28px">Ich begleite Spieler:innen, die fit sind und besser werden wollen, und unterstütze Spieler:innen in der Reha auf dem Weg zurück.</p>
+<p class="lead" style="margin-bottom:28px">Ich begleite Spieler:innen, die fit sind und besser werden wollen, und unterstütze Spieler:innen in der Reha, ergänzend zur Behandlung.</p>
 <div class="cards c2">
-<div class="card"><span class="tag">Fit und im Spielbetrieb</span><h3>Leistung entwickeln</h3><p>Mehr Power, Explosivität und Schnelligkeit, abgestimmt auf deine Spielwoche. Du willst besser werden, ohne dass dich Überlastung ausbremst.</p></div>
-<div class="card"><span class="tag l">In der Reha</span><h3>Belastbarkeit aufbauen</h3><p>Ich unterstütze dich ergänzend zu Arzt und Physiotherapie mit strukturiertem Aufbau und dokumentiertem Verlauf. Ich ersetze keine medizinische Behandlung und gebe keine Freigabe.</p></div>
+<div class="card"><span class="tag">Fit und im Spielbetrieb</span><h3>Leistung entwickeln</h3><p>Wir arbeiten an Power, Explosivität und Schnelligkeit, abgestimmt auf deine Spielwoche. Du willst besser werden und dabei belastbar bleiben.</p></div>
+<div class="card"><span class="tag l">In der Reha</span><h3>Belastbarkeit aufbauen</h3><p>Ich unterstütze dich ergänzend zu Arzt und Physiotherapie mit strukturiertem Aufbau und dokumentiertem Verlauf. Ich ersetze keine medizinische Behandlung, biete keine Reha-Therapie an und gebe keine Freigabe.</p></div>
 </div>
 </div>
 </section>
@@ -188,8 +167,8 @@ footer img{height:44px;width:auto;margin:0 auto 14px}
 <div class="wrap big">
 <div>
 <div class="eyebrow">So arbeite ich</div>
-<h2>Belastungs- und leistungsfähig werden</h2>
-<p class="lead">Wir arbeiten daran, dass du beides bist: belastbar und leistungsfähig. Nicht maximal, sondern langfristig wirksam.</p>
+<h2>Belastbar und leistungsfähig aufbauen</h2>
+<p class="lead">Wir arbeiten daran, dass du beides bist: belastbar und leistungsfähig. Nicht maximal, sondern auf langfristige Belastbarkeit ausgerichtet.</p>
 <div class="steps">
 <div class="step"><b>Test</b><span>Wir messen, wo du stehst, zum Beispiel Sprungkraft und Seitenvergleich.</span></div>
 <div class="step"><b>Plan</b><span>Ein Plan, der zu deiner Spielwoche passt, nicht zu einem Idealfall.</span></div>
@@ -224,7 +203,7 @@ footer img{height:44px;width:auto;margin:0 auto 14px}
 <p>Du erfährst, wo du stehst. Du bekommst einen Report mit Seitenvergleich.</p>
 <div class="cards c2">
 <div class="card"><h3>Selbsttest</h3><p>Du testest selbst per Handy-Video, ich werte aus.</p><div class="price">39 €</div><div class="sub">Re-Test 29 €</div></div>
-<div class="card"><h3>Einzelcheck</h3><p>Ich teste dich vor Ort mit passender Testauswahl.</p><div class="price">79 €</div><div class="sub">Re-Test 59 €</div></div>
+<div class="card"><h3>Einzelcheck</h3><p>Ich teste dich vor Ort mit passender Testauswahl. Anfahrt nach Absprache.</p><div class="price">79 €</div><div class="sub">Re-Test 59 €</div></div>
 </div>
 </div>
 
@@ -242,11 +221,11 @@ footer img{height:44px;width:auto;margin:0 auto 14px}
 <p>Test, Plan und Re-Test in einem, günstiger als einzeln.</p>
 <div class="cards c2">
 <div class="card"><span class="tag l">Test + Plan + Re-Test</span><h3>Paket mit Selbsttest</h3><div class="price">119 €</div><ul><li>Selbsttest zum Start</li><li>6-Wochen-Plan</li><li>Re-Test nach 6 Wochen</li></ul></div>
-<div class="card"><span class="tag l">Test + Plan + Re-Test</span><h3>Paket mit Einzelcheck</h3><div class="price">179 €</div><ul><li>Einzelcheck zum Start</li><li>6-Wochen-Plan</li><li>Re-Test nach 6 Wochen</li></ul></div>
+<div class="card"><span class="tag l">Test + Plan + Re-Test</span><h3>Paket mit Einzelcheck</h3><div class="price">179 €</div><ul><li>Einzelcheck zum Start</li><li>6-Wochen-Plan</li><li>Re-Test nach 6 Wochen</li></ul><div class="sub" style="margin-top:8px">Nicht als Reha-Paket</div></div>
 </div>
 </div>
 
-<p class="note">Gemäß § 19 UStG wird keine Umsatzsteuer berechnet. Du schreibst mir, ich melde mich persönlich, danach bekommst du die Rechnung.</p>
+<p class="note">Gemäß § 19 UStG wird keine Umsatzsteuer berechnet. Bezahlt wird per Überweisung auf Rechnung vor dem Start. Ein bereits bezahlter Test wird auf ein Paket angerechnet, wenn er höchstens 4 Wochen alt ist. Unter 18 nur mit Einverständnis der Eltern. Du schreibst mir, ich melde mich persönlich.</p>
 <div class="btns" style="margin-top:22px"><a class="btn" href="https://wa.me/491605951455">Jetzt per WhatsApp anfragen</a></div>
 </div>
 </section>
@@ -263,8 +242,8 @@ footer img{height:44px;width:auto;margin:0 auto 14px}
 <div class="os"><b>4 · Re-Test</b><span>Alle 8 Wochen ein Re-Test, inklusive.</span></div>
 </div>
 <div class="cards c2" style="margin-top:22px">
-<div class="card hl"><h3>Das ist dabei</h3><ul><li>Individueller Plan für deine Woche</li><li>Wöchentliches Feedback</li><li>Laufende Anpassung</li><li>Selbsttest zum Start, Re-Test alle 8 Wochen</li><li>Auch in der Reha, ergänzend zur Behandlung</li></ul></div>
-<div class="card"><div class="price">150 € <small>/ Monat</small></div><p>Bezahlt wird zu Beginn jedes Coaching-Monats. Monatlich kündbar, bis 7 Tage vor Ende des Coaching-Monats. Einzelcheck vor Ort statt Selbsttest ist gegen Aufpreis möglich.</p><div class="btns" style="margin-top:16px"><a class="btn" href="https://wa.me/491605951455">Coaching anfragen</a></div></div>
+<div class="card hl"><h3>Das ist dabei</h3><ul><li>Individueller Plan für deine Woche</li><li>Wöchentliches Feedback</li><li>Laufende Anpassung</li><li>Selbsttest zum Start, Re-Test alle 8 Wochen</li><li>Auch in der Reha, ergänzend zur Behandlung. Angaben zu Beschwerden nur über den Fragebogen mit deiner Einwilligung, nicht per Selbsttest oder Instagram</li></ul></div>
+<div class="card"><div class="price">150 € <small>/ Monat</small></div><p>Bezahlt wird zu Beginn jedes Coaching-Monats. Monatlich kündbar, bis 7 Tage vor Ende des Coaching-Monats. Einzelcheck vor Ort statt Selbsttest: +40 € je Test, als Re-Test +30 €. Gemäß § 19 UStG keine Umsatzsteuer. Unter 18 nur mit Einverständnis der Eltern.</p><div class="btns" style="margin-top:16px"><a class="btn" href="https://wa.me/491605951455">Coaching anfragen</a></div></div>
 </div>
 </div>
 </section>
@@ -275,8 +254,8 @@ footer img{height:44px;width:auto;margin:0 auto 14px}
 <div>
 <div class="eyebrow">Teams und Vereine</div>
 <h2>Die ganze Mannschaft, messbar</h2>
-<p class="lead" style="margin-bottom:18px">Für Trainer und Vereine: Ich teste deine Mannschaft vor Ort, zum Beispiel Sprungkraft und Sprint, und halte Praxiseinheiten zu Prehab, Sprint und Aufwärmen. Jeder Spieler bekommt seine Werte, du als Trainer den Überblick.</p>
-<p class="lead" style="margin-bottom:24px">Umfang und Preis besprechen wir persönlich.</p>
+<p class="lead" style="margin-bottom:18px">Für Trainer:innen und Vereine: Ich teste deine Mannschaft vor Ort, zum Beispiel Sprungkraft und Sprint, und halte Praxiseinheiten zu Prehab, Sprint und Aufwärmen. Alle Spieler:innen bekommen ihre Werte, du als Trainer:in den Überblick.</p>
+<p class="lead" style="margin-bottom:24px">Umfang und Preis besprechen wir persönlich. Bei Jugendmannschaften brauche ich das Einverständnis der Eltern.</p>
 <div class="btns"><a class="btn" href="https://wa.me/491605951455">Anfrage per WhatsApp</a><a class="btn o" href="mailto:perform.by.jb@gmail.com">Per E-Mail</a></div>
 </div>
 </div>
@@ -289,7 +268,7 @@ footer img{height:44px;width:auto;margin:0 auto 14px}
 <div class="eyebrow">Über mich</div>
 <h2>Justus Böhm</h2>
 <p class="lead">Sportwissenschaftler, 25, aus Weigenheim. Ich spiele selbst Fußball und weiß, wie wenig Zeit neben Beruf, Training und Spiel bleibt. Deshalb kein Plan, der Woche für Woche scheitert, sondern einer, der ins echte Leben passt.</p>
-<p class="lead" style="margin-top:14px">Ich begleite fitte Spieler und unterstütze in der Reha. Auch ich muss gerade selbst zurück auf den Platz: Auf Instagram zeige ich meinen Weg nach einer Knie-OP.</p>
+<p class="lead" style="margin-top:14px">Ich begleite fitte Spieler:innen und unterstütze in der Reha. Auch ich muss gerade selbst zurück auf den Platz: Auf Instagram zeige ich meinen Weg nach einer Knie-OP.</p>
 <p style="margin-top:18px"><a href="https://www.instagram.com/perform.jb">@perform.jb auf Instagram</a></p>
 </div>
 </div>
@@ -301,7 +280,7 @@ footer img{height:44px;width:auto;margin:0 auto 14px}
 <h2>Gratis für dich</h2>
 <p class="lead" style="margin-bottom:24px">Damit du ohne Kosten loslegen kannst.</p>
 <div class="cards c2">
-<div class="card"><span class="tag">PDF</span><h3>Prehab-Guide</h3><p>Übungen für Knie, Hüfte und Oberschenkelrückseite, mit Schwerpunkt zum Wählen. Für Spieler ab 18.</p><div class="btns" style="margin-top:14px"><a class="btn s" href="downloads/PERFORM_Prehab-Guide_Instagram.pdf">PDF herunterladen</a></div></div>
+<div class="card"><span class="tag">PDF</span><h3>Prehab-Guide</h3><p>Übungen für Knie, Hüfte und Oberschenkelrückseite, mit Schwerpunkt zum Wählen. Für Spieler:innen ab 18.</p><div class="btns" style="margin-top:14px"><a class="btn s" href="downloads/PERFORM_Prehab-Guide_Instagram.pdf">PDF herunterladen</a></div></div>
 <div class="card"><span class="tag l">Bald</span><h3>Weitere Inhalte</h3><p>Weitere kostenlose Inhalte folgen. Schau auf Instagram vorbei, dort kündige ich sie an.</p><p style="margin-top:12px"><a href="https://www.instagram.com/perform.jb">@perform.jb</a></p></div>
 </div>
 </div>
@@ -332,6 +311,8 @@ footer img{height:44px;width:auto;margin:0 auto 14px}
 </div>
 </div>
 </section>
+
+</main>
 
 <footer><div class="wrap">
 <img src="img/logo.png" alt="PERFORM. by JB" width="778" height="219">
